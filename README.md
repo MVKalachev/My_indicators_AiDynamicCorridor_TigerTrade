@@ -1,0 +1,1 @@
+# My_indicators_AiDynamicCorridor_TigerTrade
